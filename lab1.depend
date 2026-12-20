@@ -1,0 +1,9 @@
+# depslib dependency file v1.0
+1797754158 source:e:\fall 26 27\computer graphics\lab1\main.cpp
+	<windows.h>
+	<GL/glut.h>
+	<cmath>
+	<vector>
+	<cstdlib>
+	<ctime>
+
